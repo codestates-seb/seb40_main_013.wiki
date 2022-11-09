@@ -8,5 +8,4 @@
   <ul>
     <li><a href="https://github.com/codestates-seb/seb40_main_013/wiki/%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95">초기 버전 세팅</a></li>
     <li><a href="https://github.com/codestates-seb/seb40_main_013/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
-    <li>API</li>
   </ul>
